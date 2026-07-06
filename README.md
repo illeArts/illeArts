@@ -2,7 +2,7 @@
 
 # illeMc / illeArts GmbH
 
-Building **AAIA**, a modular AI assistant ecosystem for local-first automation, server-controlled tools, mobile trust flows, and installable modules.
+Building **AAIA**, a modular AI assistant ecosystem for local-first automation, server-controlled tools, mobile trust framework, and installable modules.
 
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?logo=dotnet&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-iOS-F05138?logo=swift&logoColor=white)
