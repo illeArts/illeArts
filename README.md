@@ -1,3 +1,5 @@
+![Andre Iljaschow - AAIA Architect](assets/github-profile-banner.png)
+
 # illeMc / illeArts GmbH
 
 Building **AAIA**, a modular AI assistant ecosystem for local-first automation, server-controlled tools, mobile trust flows, and installable modules.
